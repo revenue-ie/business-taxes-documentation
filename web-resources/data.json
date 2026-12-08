@@ -440,8 +440,26 @@
 	"Form11": {
 		"title": "Form11 - Schema & Notes",
 		"anchor": "PIT",
-		"cardText": "<p>This section provides documentation which advises users on the available schema & notes for each available version of Form11. In order to aid third party development and integration work, we have made a provisional XML schema available for the Form 11 2025 marked with (“Currently In Development”). Please be advised that this schema is currently in development and is intended for initial guidance and testing purposes only. As the schema is not yet final, its structure and elements are subject to change prior to the official release.",
+		"cardText": "<p>This section provides documentation which advises users on the available schema & notes for each available version of Form11. In order to aid third party development and integration work, we have made a provisional XML schema available for the Form 11 2026 marked with (“Currently In Development”). Please be advised that this schema is currently in development and is intended for initial guidance and testing purposes only. As the schema is not yet final, its structure and elements are subject to change prior to the official release.",
 		"cards": [
+			{
+				"link": "form11/pit1/v27/form11-v27-schema.xsd",
+				"description": "Form11 Schema v27 (“Currently In Development”)",
+				"anchor": "Form11_Schema_v27",
+				"type": "Schema",
+				"environment": "Tax periods ending in 2026",
+				"dateLastUpdated": "07/12/2026",
+				"category": "download"
+			},
+			{
+				"link": "form11/pit1/v27/form11v27notes.pdf",
+				"description": "Form11 Notes v27",
+				"anchor": "Form11_Notes_v27",
+				"type": "PDF",
+				"environment": "Tax periods ending in 2026",
+				"dateLastUpdated": "07/12/2026",
+				"category": "download"
+			},
           {
             "link": "form11/pit1/v26/form11-v26-schema.xsd",
             "description": "Form11 Schema v26",
@@ -879,8 +897,26 @@
 	"Form1-Firms": {
 		"title": "Form1-Firms - Schema & Notes",
 		"anchor": "PIT",
-		"cardText": "<p>This section provides documentation which advises users on the available schema & notes for each available version of Form1-Firms",
+		"cardText": "<p>This section provides documentation which advises users on the available schema & notes for each available version of Form1-Firms. In order to aid third party development and integration work, we have made a provisional XML schema available for the Form1-Firms 2026 marked with (“Currently In Development”). Please be advised that this schema is currently in development and is intended for initial guidance and testing purposes only. As the schema is not yet final, its structure and elements are subject to change prior to the official release.",
 		"cards": [
+			{
+				"link": "form1firms/pit1/v27/form1firms-v27-schema.xsd",
+				"description": "Form1-Firms Schema v27 (“Currently In Development”)",
+				"anchor": "Form1-Firms_Schema_v27",
+				"type": "Schema",
+				"environment": "Tax periods ending in 2026",
+				"dateLastUpdated": "07/12/2026",
+				"category": "download"
+			},
+			{
+				"link": "form1firms/pit1/v27/form1firmsv27notes.pdf",
+				"description": "Form1-Firms Notes v27 (“Currently In Development”)",
+				"anchor": "Form1-Firms_Notes_v27",
+				"type": "PDF",
+				"environment": "Tax periods ending in 2026",
+				"dateLastUpdated": "07/12/2026",
+				"category": "download"
+			},
             {
               "link": "form1firms/pit1/v26/form1firms-v26-schema.xsd",
               "description": "Form1-Firms Schema v26",
@@ -1246,8 +1282,26 @@
 	"Form1-Trusts & Estates": {
 		"title": "Form1-Trusts & Estates - Schema & Notes",
 		"anchor": "PIT",
-		"cardText": "<p>This section provides documentation which advises users on the available schema & notes for each available version of Form1-Trusts & Estates.",
+		"cardText": "<p>This section provides documentation which advises users on the available schema & notes for each available version of Form1-Trusts & Estates. In order to aid third party development and integration work, we have made a provisional XML schema available for the Form1-Trusts & Estates 2026 marked with (“Currently In Development”). Please be advised that this schema is currently in development and is intended for initial guidance and testing purposes only. As the schema is not yet final, its structure and elements are subject to change prior to the official release.",
 		"cards": [
+			{
+				"link": "form1/pit1/v20/form1-v20-schema.xsd",
+				"description": "Form1 Schema v20 (Currently In Development)",
+				"anchor": "Form1_Schema_v20",
+				"type": "Schema",
+				"environment": "Tax periods ending in 2026",
+				"dateLastUpdated": "07/12/2026",
+				"category": "download"
+			},
+			{
+				"link": "form1/pit1/v20/form1v120notes.pdf",
+				"description": "Form1 Notes v20 (Currently In Development)",
+				"anchor": "Form1_Notes_v20",
+				"type": "PDF",
+				"environment": "Tax periods ending in 2026",
+				"dateLastUpdated": "07/12/2026",
+				"category": "download"
+			},
             {
               "link": "form1/pit1/v19/form1-v19-schema.xsd",
               "description": "Form1 Schema v19– (Currently In Development)",
